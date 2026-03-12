@@ -1,0 +1,86 @@
+/* =========================
+   REGISTER PAGE - CORRIGÉ
+========================= */
+
+.register-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* Utilise min-height pour bien centrer verticalement */
+  background-color: #f9f9f9; /* Fond légèrement gris pour faire ressortir la carte */
+  padding: 20px;
+}
+
+.register-card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px; /* Réduit un peu pour coller à l'image */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center; /* Centre le titre et le bouton */
+}
+
+.register-card h2 {
+  color: #d90000; /* Le rouge du titre "Inscription" */
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+
+/* Style spécifique pour le bouton */
+.btn-register {
+  background: #e60000;
+  color: white;
+  border: none;
+  width: 80%; /* Le bouton sur l'image n'est pas à 100% de large */
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-register:hover {
+  background: #b30000;
+}
+
+/* Le lien en bas */
+.footer-link {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.footer-link a {
+  color: #d90000;
+  text-decoration: none;
+  font-weight: bold;
+}
+/* 1. Had l-code darouri bach l-padding matkhrejch l-input 3la l-itine */
+* {
+  box-sizing: border-box;
+}
+
+.input-group {
+  width: 100%;
+  margin-bottom: 20px;
+  text-align: left; /* Bach l-label ibqa l-issar */
+}
+
+/* 2. Hadou houma li m9adin west l-image dyalk */
+.input-group input {
+  width: 100% !important; /* Bach yakhed la largeur kamla dyal l-card */
+  display: block;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+/* 3. L-container dyal l'œil khassu ikoun hta houwa 100% */
+.input-group div[style*="position: relative"] {
+  width: 100%;
+  display: block;
+}

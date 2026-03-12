@@ -1,0 +1,106 @@
+/* استيراد الخطوط الاحترافية من Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;500;700&family=Teko:wght@400;700&display=swap');
+
+.custom-footer {
+    background: linear-gradient(180deg, #1a1a1a 0%, #000000 100%); /* تدرج أسود فخم */
+    border-top: 4px solid #e60000; /* الخط الأحمر المميز لكوكاكولا */
+    color: #ffffff;
+    font-family: 'Oswald', sans-serif; /* خط عصري للروابط */
+    position: relative;
+    overflow: hidden;
+}
+
+/* ستايل الروابط (Mentions / Contact) */
+.footer-links .footer-link-item {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 300;
+    transition: all 0.3s ease;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+.footer-links .footer-link-item:hover {
+    color: #e60000; /* كيتغير للأحمر عند تمرير الماوس */
+    padding-left: 5px;
+}
+
+.divider {
+    color: #444444;
+    margin: 0 15px;
+    font-weight: 100;
+}
+
+/* ستايل اللوغو الصغير في الوسط */
+.footer-mini-logo {
+    height: 45px;
+    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    filter: grayscale(1) brightness(1.2); /* كيبان أبيض وأسود فالبداية */
+}
+
+.footer-mini-logo:hover {
+    filter: grayscale(0) brightness(1); /* كيرجع لونه الأصلي ملي كتدوز عليه */
+    transform: scale(1.15) rotate(5deg);
+}
+
+/* دوائر وسائل التواصل الاجتماعي */
+.social-circle {
+    width: 42px;
+    height: 42px;
+    background: rgba(255, 255, 255, 0.05); /* خلفية شفافة خفيفة */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.social-circle:hover {
+    background: #e60000; /* كيولي أحمر كوكاكولا */
+    color: #ffffff;
+    transform: translateY(-8px) scale(1.1); /* كيتنفخ ويطلع للفوق */
+    box-shadow: 0 10px 20px rgba(230, 0, 0, 0.4); /* ظل أحمر متوهج */
+    border-color: #e60000;
+}
+
+/* الخط الفاصل السفلي */
+.footer-hr {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(255,255,255,0.1), transparent);
+    margin: 30px 0 20px 0;
+}
+
+/* نص حقوق الملكية */
+.copyright-text {
+    font-size: 0.85rem;
+    color: #666666;
+    letter-spacing: 1px;
+    font-weight: 300;
+    margin-bottom: 0;
+}
+
+/* Responsive: التعامل مع الشاشات الصغيرة (التليفون) */
+@media (max-width: 768px) {
+    .custom-footer {
+        padding-top: 40px;
+    }
+    
+    .footer-links {
+        margin-bottom: 25px;
+    }
+    
+    .social-circle {
+        width: 38px;
+        height: 38px;
+    }
+    
+    .divider {
+        margin: 0 8px;
+    }
+}

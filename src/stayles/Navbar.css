@@ -1,0 +1,66 @@
+/* NAVBAR CONTAINER */
+.coca-navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 60px;
+  background: linear-gradient(90deg,#e60000,#ff1a1a);
+  box-shadow:0 3px 10px rgba(0,0,0,0.2);
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+/* LOGO */
+.coca-logo{
+  color:white;
+  font-size:26px;
+  font-weight:bold;
+  text-decoration:none;
+  font-family: 'Segoe UI', sans-serif;
+  letter-spacing:1px;
+}
+
+/* LINKS CONTAINER */
+.nav-links{
+  display:flex;
+  gap:35px;
+}
+
+/* LINK STYLE */
+.nav-item{
+  color:white;
+  text-decoration:none;
+  font-size:16px;
+  font-weight:500;
+  position:relative;
+  padding-bottom:5px;
+  transition:0.3s;
+}
+
+/* HOVER EFFECT */
+.nav-item:hover{
+  opacity:0.8;
+}
+
+/* UNDERLINE EFFECT */
+.nav-item::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-3px;
+  width:0%;
+  height:3px;
+  background:white;
+  transition:0.3s;
+}
+
+/* HOVER UNDERLINE */
+.nav-item:hover::after{
+  width:100%;
+}
+
+/* ACTIVE LINK */
+.active-link::after{
+  width:100%;
+}

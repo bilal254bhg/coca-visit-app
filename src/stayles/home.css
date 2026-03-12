@@ -1,0 +1,242 @@
+/* GLOBAL */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+.home-container{
+width:100%;
+overflow-x:hidden;
+background:#f7f7f7;
+}
+
+/* HERO */
+
+.home-hero-wrapper{
+
+background:#e60000;
+color:white;
+text-align:center;
+
+padding:90px 20px 160px 20px;
+
+border-bottom-left-radius:50% 20%;
+border-bottom-right-radius:50% 20%;
+}
+
+.hero-section h1 {
+    font-size: 4rem;      /* Kberna l-ktaba chwiya */
+    font-weight: 800;     /* Ghlidnaha bezzaf bach t-ban bhal Coca-Cola */
+    letter-spacing: -2px; /* M9rbin l-7uruf l-ba3dyathom */
+    margin-bottom: 5px;
+    text-transform: none; /* Khalliha kima hiya */
+}
+
+.hero-section p{
+
+font-size:1.2rem;
+opacity:0.9;
+}
+
+/* CARDS */
+
+.cards-section{
+
+display:flex;
+justify-content:center;
+align-items:stretch;
+
+gap:30px;
+
+margin-top:-120px;
+
+padding:0 20px;
+
+flex-wrap:wrap;
+}
+
+.visitor-card{
+
+background:white;
+
+width:320px;
+
+border-radius:16px;
+
+box-shadow:0 12px 30px rgba(0,0,0,0.15);
+
+overflow:hidden;
+
+transition:0.35s;
+}
+
+.visitor-card:hover{
+
+transform:translateY(-12px) scale(1.02);
+
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+.active-card{
+
+border:2px solid #e60000;
+}
+
+/* IMAGE */
+
+.card-image{
+
+width:100%;
+height:200px;
+
+background-size:cover;
+background-position:center;
+}
+
+/* ONLINE IMAGES */
+
+.bg-pro{
+background-image:url("https://storage.letudiant.fr/mediatheque/letudiant/2/9/2753929-le-visiteur-medical-informe-les-professionnels-de-la-sante-sur-les-produits-pharmaceutiques-ou-medicaux-632x421.jpg");
+}
+
+.bg-intern{
+background-image:url("https://images.unsplash.com/photo-1556761175-4b46a572b786");
+}
+
+.bg-other{
+background-image:url("https://images.unsplash.com/photo-1515169067868-5387ec356754");
+}
+
+/* CARD INFO */
+
+.card-info{
+
+padding:25px;
+text-align:center;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+}
+
+.card-info span{
+
+font-size:15px;
+color:#444;
+
+margin-bottom:20px;
+}
+
+/* BUTTON */
+
+.btn-select{
+
+background:#e60000;
+
+color:white;
+
+border:none;
+
+padding:12px;
+
+border-radius:8px;
+
+font-size:16px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:0.3s;
+}
+
+.btn-select:hover{
+
+background:#c00000;
+
+transform:scale(1.05);
+}
+
+/* STEPS */
+
+.steps-section{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:20px;
+
+padding:70px 20px;
+
+flex-wrap:wrap;
+}
+
+.step{
+
+font-size:15px;
+
+color:#555;
+}
+
+.step-arrow{
+
+font-size:20px;
+
+color:#ccc;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width:768px){
+
+.hero-section h1{
+font-size:2.3rem;
+}
+
+.cards-section{
+
+margin-top:-90px;
+
+gap:20px;
+}
+
+.visitor-card{
+
+width:90%;
+max-width:380px;
+}
+
+.steps-section{
+
+flex-direction:column;
+
+gap:15px;
+}
+
+.step-arrow{
+display:none;
+}
+
+}
+.visitor-card h3 {
+    font-family: 'Poppins', sans-serif; /* Khass tkoun deja derti l-import l-foq */
+    font-size: 1.25rem;       /* Kberna l-ktaba chwiya */
+    font-weight: 700;         /* Ghlidnaha bach t-ban impactful */
+    color: #333;              /* Lon rmedi rami bach t-ban modern */
+    text-align: center;       /* Darouri bach t-ji f l-west */
+    padding: 15px 10px;       /* Mousafa m3a l-جنبات o l-foq */
+    margin: 0;                /* Mse7na l-marge l-asliya */
+    letter-spacing: -0.5px;   /* Bach l-7ourouf i-jiw m9arbin chwiya */
+}
+
+
